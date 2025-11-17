@@ -48,7 +48,7 @@ def main():
             book.show_all()
         elif command == "exit":
             save_data(book)
-            print("👋 Вихід із програми. Дані збережено.")
+            print("Вихід із програми. Дані збережено.")
             break
         else:
             print("Невідома команда.")
